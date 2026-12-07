@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MyPad",
+    "icon": "./assets/brand/icon.png",
+    "slug": "mypad",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {
+      "package": "app.mypad.workspace",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/adaptive-foreground.png",
+        "backgroundColor": "#440844"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "name": "MyPad",
+      "shortName": "MyPad",
+      "favicon": "./assets/brand/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow MyPad to record a voice draft when you choose Record.",
+          "enableBackgroundRecording": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ]
+  }
+}

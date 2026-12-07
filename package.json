@@ -1,0 +1,23 @@
+{
+  "name": "mypad",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/client"
+  ],
+  "engines": {
+    "node": "^22.13.0 || ^24.3.0 || >=26.0.0"
+  },
+  "scripts": {
+    "start": "npm run start -w @mypad/client",
+    "web": "npm run web -w @mypad/client",
+    "android": "npm run android -w @mypad/client",
+    "typecheck": "npm run typecheck -w @mypad/client",
+    "test": "npm run test -w @mypad/client",
+    "build:web": "npm run build:web -w @mypad/client",
+    "postinstall": "npm run prepare:reader -w @mypad/client"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
+  }
+}
